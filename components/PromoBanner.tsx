@@ -229,6 +229,10 @@ export function PromoBanner() {
 
   if (!open || !left) return null;
 
+  // 30 % len do konca roka 2026; potom opäť 23 % (výška DPH)
+
+  const zlava = Date.now() < new Date(2027, 0, 1).getTime() ? 30 : 23;
+
   const units: Array<[number, string]> = [
     [left.days, "dní"],
     [left.hours, "hod"],
@@ -296,16 +300,17 @@ export function PromoBanner() {
               </span>
             </span>
 
-            {/* Zľava */}
+            {/* Zľava: do 31. 12. 2026 zvýšená na 30 %, od 1. 1. 2027 sa sama vráti na 23 % vo výške
+                DPH (Peter, 6. 12. 2026) — prepína ju dátum, na Nový rok netreba nič nasadzovať */}
             <div className="mt-7 flex items-start justify-center">
               <span className="bg-gradient-to-br from-gold via-gold to-gold-hover bg-clip-text font-display text-[clamp(5rem,20vw,6.5rem)] font-extrabold leading-[0.82] tracking-[-0.04em] text-transparent">
-                23
+                {zlava}
               </span>
               <span className="ml-1.5 mt-3 font-display text-3xl font-extrabold text-gold/80">%</span>
             </div>
 
             <p className="mt-4 font-display text-xl font-bold tracking-tight text-brown">
-              vianočná zľava vo výške DPH
+              {zlava === 30 ? "vianočná zľava" : "vianočná zľava vo výške DPH"}
             </p>
             <p className="mt-1.5 text-sm text-mutedbrand">na všetky produkty</p>
 
