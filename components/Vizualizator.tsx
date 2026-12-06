@@ -288,7 +288,7 @@ export function Vizualizator() {
       if (navigator.canShare?.({ files: [file] })) {
         await navigator.share({
           files: [file],
-          title: "Moja vizualizácia od WoodSteel",
+          title: "Moja vizualizácia od Woodsteel",
           text: `${produktData.nazev} — ${farbaData.nazev}`,
         });
       }

@@ -19,11 +19,11 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://woodsteel.sk"),
-  title: "WoodSteel.sk - Zimné záhrady, pergoly a zasklenia terás",
+  title: "Woodsteel.sk - Zimné záhrady, pergoly a zasklenia terás",
   description:
     "Vlastná SK výroba aj montáž. Cenová ponuka do 24 hodín, bezplatná obhliadka. 250+ realizácií, 5 rokov záruka.",
   openGraph: {
-    title: "WoodSteel — Outdoor priestor, ktorý milujete celý rok",
+    title: "Woodsteel — Outdoor priestor, ktorý milujete celý rok",
     description:
       "Pergoly, zimné záhrady, zasklenia terás. Vlastná SK výroba a montáž od roku 2021.",
     type: "website",

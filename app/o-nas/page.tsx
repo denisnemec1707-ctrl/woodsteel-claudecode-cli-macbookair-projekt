@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 import { stats } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "O nás - WoodSteel.sk",
+  title: "O nás - Woodsteel.sk",
   description:
     "Vlastná slovenská výroba a montáž od roku 2021. Showroom v Rovinke a tím, ktorý vedie zákazku od návrhu po odovzdanie.",
   alternates: { canonical: "https://woodsteel.sk/o-nas/" },
@@ -50,7 +50,7 @@ export default function ONasPage() {
           {/* Nočná osvetlená zimná záhrada — pozadie celej hero sekcie */}
           <Image
             src="/images/zimna-zahrada-nocna-osvetlena.jpeg"
-            alt="Osvetlená zimná záhrada WoodSteel v noci"
+            alt="Osvetlená zimná záhrada Woodsteel v noci"
             fill
             priority
             sizes="100vw"
@@ -75,7 +75,7 @@ export default function ONasPage() {
               Komunikujeme proces od&nbsp;A&nbsp;po&nbsp;Z
             </h2>
             <p className="mt-7 text-lg text-charcoal leading-relaxed">
-              WoodSteel je slovenská spoločnosť, ktorá sa zameriava na realizáciu
+              Woodsteel je slovenská spoločnosť, ktorá sa zameriava na realizáciu
               exteriérových konštrukcií z dreva a hliníka — pergoly, zimné záhrady
               a zasklenia terás. Klientom poskytujeme komplexné služby od návrhu
               projektu až po samotnú realizáciu.

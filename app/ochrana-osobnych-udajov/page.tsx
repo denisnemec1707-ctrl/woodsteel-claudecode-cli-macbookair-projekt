@@ -4,7 +4,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Ochrana osobných údajov - WoodSteel.sk",
+  title: "Ochrana osobných údajov - Woodsteel.sk",
   description:
     "Informácie o spracúvaní osobných údajov podľa čl. 13 nariadenia GDPR — prevádzkovateľ, účel, rozsah, doba uchovávania a práva dotknutej osoby.",
   alternates: { canonical: "https://woodsteel.sk/ochrana-osobnych-udajov/" },
@@ -51,7 +51,7 @@ export default function OchranaOsobnychUdajovPage() {
         <section className="pt-32 lg:pt-40 pb-12 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-brown">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <span className="text-mutedbrand">Ochrana osobných údajov</span>
             </div>

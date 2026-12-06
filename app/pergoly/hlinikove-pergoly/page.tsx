@@ -3,7 +3,7 @@ import { ProductSubpage } from "@/components/ProductSubpage";
 import { pergolaFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Hliníkové pergoly - WoodSteel.sk",
+  title: "Hliníkové pergoly - Woodsteel.sk",
   description:
     "Hliníkové pergoly na mieru s integrovaným žľabom a prípravou na neskoršie zasklenie. Odolné voči počasiu, ľahké na údržbu, s modernými líniami.",
   alternates: { canonical: "https://woodsteel.sk/pergoly/hlinikove-pergoly/" },

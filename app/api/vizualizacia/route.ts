@@ -94,7 +94,7 @@ function dataUrlToInline(dataUrl: string): InlineImage | null {
 // ── Prompt ────────────────────────────────────────────────────────────────
 
 const INTRO =
-  "You are creating a photorealistic sales visualization for WoodSteel, " +
+  "You are creating a photorealistic sales visualization for Woodsteel, " +
   "a manufacturer of premium aluminium pergolas and winter gardens.\n\n";
 
 function promptSFotkou(produktEn: string, farba: string, refCount: number) {
@@ -102,11 +102,11 @@ function promptSFotkou(produktEn: string, farba: string, refCount: number) {
     INTRO +
     "The FIRST image is a photo of a customer's house.\n" +
     (refCount > 0
-      ? `The following ${refCount} image(s) are reference photos of real WoodSteel installations — ` +
+      ? `The following ${refCount} image(s) are reference photos of real Woodsteel installations — ` +
         "carefully study the construction style, slim profiles, glazing, roof design and proportions " +
         "and replicate them faithfully.\n"
       : "") +
-    `\nTask: Edit the FIRST image so that a WoodSteel ${produktEn} in color "${farba}" ` +
+    `\nTask: Edit the FIRST image so that a Woodsteel ${produktEn} in color "${farba}" ` +
     "is naturally attached to the house, in the most suitable position (typically over the terrace " +
     "or along the main rear facade). Match the perspective, lighting, shadows and weather of the " +
     "original photo. The house, garden and all other elements must remain exactly as in the original " +
@@ -118,11 +118,11 @@ function promptBezFotky(produktEn: string, farba: string, prostrediEn: string, r
   return (
     INTRO +
     (refCount > 0
-      ? `The ${refCount} attached images are reference photos of real WoodSteel installations — ` +
+      ? `The ${refCount} attached images are reference photos of real Woodsteel installations — ` +
         "carefully study the construction style, slim profiles, glazing, roof design and proportions " +
         "and replicate them faithfully.\n\n"
       : "") +
-    `Task: Create a single photorealistic exterior photograph of a WoodSteel ${produktEn} ` +
+    `Task: Create a single photorealistic exterior photograph of a Woodsteel ${produktEn} ` +
     `in color "${farba}", built at ${prostrediEn}. ` +
     "Shoot it like a professional architectural photographer: three-quarter view, eye level, " +
     "soft late-afternoon daylight, clear sky, tasteful outdoor furniture under the structure. " +

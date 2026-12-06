@@ -9,7 +9,7 @@ import { Vizualizator } from "@/components/Vizualizator";
 import { UkazkaPredPo } from "@/components/UkazkaPredPo";
 
 export const metadata: Metadata = {
-  title: "AI vizualizácia pergoly a zimnej záhrady zadarmo — WoodSteel",
+  title: "AI vizualizácia pergoly a zimnej záhrady zadarmo — Woodsteel",
   description:
     "Vyberte produkt a farbu a umelá inteligencia vám počas chvíľky vytvorí fotorealistickú vizualizáciu. Zadarmo, nezáväzne, podľa našich skutočných realizácií.",
   alternates: { canonical: "https://woodsteel.sk/vizualizacia/" },
@@ -65,7 +65,7 @@ export default function VizualizaciaPage() {
 
           <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold/70 mb-6">
-              <Link href="/" className="hover:text-gold transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-gold transition-colors">Woodsteel</Link>
               <span className="opacity-40 mx-2">/</span>
               <span className="text-cream/50">Vizualizácia</span>
             </div>

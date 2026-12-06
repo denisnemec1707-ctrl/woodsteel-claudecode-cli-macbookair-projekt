@@ -3,7 +3,7 @@ import { ProductSubpage } from "@/components/ProductSubpage";
 import { pergolaFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Drevené pergoly - WoodSteel.sk",
+  title: "Drevené pergoly - Woodsteel.sk",
   description:
     "Drevené pergoly na mieru z lepeného dreva. Prirodzené teplo, tvarová stálosť a príprava na neskoršie zasklenie. Vlastná SK výroba.",
   alternates: { canonical: "https://woodsteel.sk/pergoly/drevene-pergoly/" },

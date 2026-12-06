@@ -8,7 +8,7 @@ import { generalFaqs, pergolaFaqs, zimnaZahradaFaqs, zasklenieFaqs } from "@/lib
 import { JsonLd, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Časté otázky - WoodSteel.sk",
+  title: "Časté otázky - Woodsteel.sk",
   description:
     "Odpovede na najčastejšie otázky o pergolách, zimných záhradách a zasklení terás — termíny, záruky aj priebeh montáže.",
   alternates: { canonical: "https://woodsteel.sk/faq/" },
@@ -27,7 +27,7 @@ export default function FaqPage() {
         <section className="pt-32 lg:pt-40 pb-12 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-brown">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <span className="text-mutedbrand">FAQ</span>
             </div>

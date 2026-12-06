@@ -7,7 +7,7 @@ import { BlogIndex } from "@/components/BlogIndex";
 import { blogPosts, blogKategorie, readingMinutes } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Články - WoodSteel.sk",
+  title: "Články - Woodsteel.sk",
   description:
     "Rady a návody k pergolám, zimným záhradám a zasklievaniu terás — od kotvenia konštrukcie po údržbu.",
   alternates: { canonical: "https://woodsteel.sk/clanky/" },
@@ -38,7 +38,7 @@ export default function ClankyPage() {
 
           <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-5">
-              <Link href="/" className="hover:text-brown transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown transition-colors">Woodsteel</Link>
               <span className="opacity-50 mx-2">/</span>
               <span className="text-mutedbrand">Články</span>
             </div>

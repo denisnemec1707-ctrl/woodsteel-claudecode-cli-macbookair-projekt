@@ -10,7 +10,7 @@ import { ShowroomBooking } from "@/components/ShowroomBooking";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Showroom - WoodSteel.sk",
+  title: "Showroom - Woodsteel.sk",
   description:
     "Navštívte náš showroom v Rovinke. Sadnite si pod hotovú zimnú záhradu a pozrite si, ako vyzerá a pôsobí výsledok, skôr než sa preň rozhodnete.",
   alternates: { canonical: "https://woodsteel.sk/showroom/" },
@@ -64,7 +64,7 @@ export default function ShowroomPage() {
           <div className="absolute inset-0 overflow-hidden">
             <Image
               src="/images/showroom-vystavna-zz-exterier.jpeg"
-              alt="Výstavná zimná záhrada WoodSteel v Rovinke"
+              alt="Výstavná zimná záhrada Woodsteel v Rovinke"
               fill
               priority
               sizes="100vw"
@@ -77,7 +77,7 @@ export default function ShowroomPage() {
 
           <div className="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 pb-16 pt-32">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-white transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-white transition-colors">Woodsteel</Link>
               <span>/</span>
               <span className="text-white">Showroom</span>
             </div>

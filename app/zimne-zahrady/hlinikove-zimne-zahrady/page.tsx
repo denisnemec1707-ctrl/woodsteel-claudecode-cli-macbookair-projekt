@@ -3,7 +3,7 @@ import { ProductSubpage } from "@/components/ProductSubpage";
 import { zimnaZahradaFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Hliníkové zimné záhrady - WoodSteel.sk",
+  title: "Hliníkové zimné záhrady - Woodsteel.sk",
   description:
     "Hliníkové zimné záhrady na mieru. Sliding systémy, bezúdržbová konštrukcia s úpravou komaxit, garancia 5+ rokov.",
   alternates: { canonical: "https://woodsteel.sk/zimne-zahrady/hlinikove-zimne-zahrady/" },

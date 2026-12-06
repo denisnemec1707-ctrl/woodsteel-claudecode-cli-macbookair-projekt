@@ -39,7 +39,7 @@ export function ProductSubpage({ breadcrumb, hero, intro, features, realizationF
           <div className="absolute inset-0 bg-gradient-to-t from-brown/95 via-brown/60 to-brown/20" />
           <div className="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 pb-16 pt-32 lg:pb-24 lg:pt-40">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-white transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-white transition-colors">Woodsteel</Link>
               <span>/</span>
               <Link href={breadcrumb.parentHref} className="hover:text-white transition-colors">{breadcrumb.parentLabel}</Link>
               <span>/</span>

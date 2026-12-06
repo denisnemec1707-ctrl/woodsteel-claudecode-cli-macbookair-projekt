@@ -13,7 +13,7 @@ import { zasklenieFaqs } from "@/lib/faqs";
 import { JsonLd, productSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Zasklenie terás - WoodSteel.sk",
+  title: "Zasklenie terás - Woodsteel.sk",
   description:
     "Rámové a bezrámové zasklenie terás a balkónov. Chráni pred vetrom a dažďom, terasu využijete aj mimo sezóny.",
   alternates: { canonical: "https://woodsteel.sk/zasklenie-teras/" },
@@ -63,7 +63,7 @@ export default function ZasklenieTerasPage() {
     <>
       <JsonLd
         data={productSchema({
-          name: "Zasklenie terás WoodSteel",
+          name: "Zasklenie terás Woodsteel",
           description:
             "Bezrámové posuvné systémy pre zasklenie terás. V lete otvorené, v zime uzavretý priestor.",
           image:
@@ -86,7 +86,7 @@ export default function ZasklenieTerasPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-brown/95 via-brown/60 to-brown/20" />
           <div className="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 pb-20 pt-32 lg:pb-24 lg:pt-40">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-white transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-white transition-colors">Woodsteel</Link>
               <span>/</span>
               <span className="text-white">Zasklenie terás</span>
             </div>
@@ -114,7 +114,7 @@ export default function ZasklenieTerasPage() {
           <div className="max-w-3xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
               <span className="w-8 h-px bg-gold/60" />
-              Zasklenie terasy od WoodSteel.sk
+              Zasklenie terasy od Woodsteel.sk
             </div>
             <h2 className="text-display-2 font-bold text-brown">
               Terasa, ktorú využijete aj mimo sezóny

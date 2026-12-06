@@ -1,4 +1,4 @@
-// Real assets reused from existing WoodSteel sites (prod + dev media library).
+// Real assets reused from existing Woodsteel sites (prod + dev media library).
 
 export const team = [
   {

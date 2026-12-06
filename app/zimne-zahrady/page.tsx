@@ -15,7 +15,7 @@ import { zimnaZahradaFaqs } from "@/lib/faqs";
 import { JsonLd, productSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Zimné záhrady - WoodSteel.sk",
+  title: "Zimné záhrady - Woodsteel.sk",
   description:
     "Drevené a hliníkové zimné záhrady na mieru. Rámové aj bezrámové zasklenie, vlastná SK výroba a montáž.",
   alternates: { canonical: "https://woodsteel.sk/zimne-zahrady/" },
@@ -57,7 +57,7 @@ export default function ZimneZahradyPage() {
     <>
       <JsonLd
         data={productSchema({
-          name: "Zimné záhrady WoodSteel",
+          name: "Zimné záhrady Woodsteel",
           description:
             "Hliníkové alebo drevené zimné záhrady na mieru. Zasklenie rámové aj bezrámové, sliding systémy. Vlastná SK výroba.",
           image:
@@ -71,7 +71,7 @@ export default function ZimneZahradyPage() {
         <section className="relative min-h-[80svh] flex items-end overflow-hidden">
           <Image
             src="/images/zimna-zahrada-hero.jpeg"
-            alt="Hliníková zimná záhrada WoodSteel"
+            alt="Hliníková zimná záhrada Woodsteel"
             fill
             priority
             sizes="100vw"
@@ -80,7 +80,7 @@ export default function ZimneZahradyPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-brown/95 via-brown/60 to-brown/20" />
           <div className="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 pb-20 pt-32 lg:pb-24 lg:pt-40">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-white transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-white transition-colors">Woodsteel</Link>
               <span>/</span>
               <span className="text-white">Zimné záhrady</span>
             </div>
@@ -130,7 +130,7 @@ export default function ZimneZahradyPage() {
             <div>
               <div className="text-eyebrow text-gold mb-4">Štandardná výbava</div>
               <h2 className="text-display-2 font-bold text-brown">Bývanie pod hviezdami, aj v zime.</h2>
-              <p className="mt-6 text-mutedbrand leading-relaxed">Každá zimná záhrada od WoodSteel prejde 5-krokovým procesom — od osobného zamerania až po finálnu montáž naším tímom.</p>
+              <p className="mt-6 text-mutedbrand leading-relaxed">Každá zimná záhrada od Woodsteel prejde 5-krokovým procesom — od osobného zamerania až po finálnu montáž naším tímom.</p>
             </div>
             <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-4">
               {features.map((f) => (

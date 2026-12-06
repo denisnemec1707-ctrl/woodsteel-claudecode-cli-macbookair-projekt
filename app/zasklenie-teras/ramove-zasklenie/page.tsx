@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { GlazingSystemPage } from "@/components/GlazingSystemPage";
 
 export const metadata: Metadata = {
-  title: "Rámové zasklenie terás - WoodSteel.sk",
+  title: "Rámové zasklenie terás - Woodsteel.sk",
   description:
     "Hliníkový rámový posuvný systém na zasklenie terasy. Jednosklo alebo izolačné dvojsklo, zasklenie až do výšky 2,7 metra, priaznivý pomer cena/výkon.",
   alternates: { canonical: "https://woodsteel.sk/zasklenie-teras/ramove-zasklenie/" },

@@ -33,7 +33,7 @@ export function Footer() {
           <div className="col-span-2 lg:col-span-1">
             <Image
               src="/logo/woodsteel-logo.png"
-              alt="WoodSteel"
+              alt="Woodsteel"
               width={336}
               height={200}
               className="h-10 sm:h-12 w-auto [filter:brightness(0)_invert(1)]"
@@ -100,7 +100,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 sm:mt-16 pt-6 sm:pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs text-cream/55">
-          <div>© {new Date().getFullYear()} WoodSteel.sk. Všetky práva vyhradené.</div>
+          <div>© {new Date().getFullYear()} Woodsteel.sk. Všetky práva vyhradené.</div>
           <div className="flex gap-6">
             <Link href="/ochrana-osobnych-udajov" className="inline-block py-2 hover:text-gold transition-colors">Ochrana osobných údajov</Link>
             <Link href="/cookies" className="inline-block py-2 hover:text-gold transition-colors">Cookies</Link>

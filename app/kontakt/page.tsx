@@ -7,7 +7,7 @@ import { InquiryForm } from "@/components/InquiryForm";
 import { MapEmbed } from "@/components/MapEmbed";
 
 export const metadata: Metadata = {
-  title: "Kontakt - WoodSteel.sk",
+  title: "Kontakt - Woodsteel.sk",
   description:
     "Napíšte nám alebo zavolajte a dohodnite si bezplatnú obhliadku. Showroom v Rovinke, pôsobíme po celom Slovensku.",
   alternates: { canonical: "https://woodsteel.sk/kontakt/" },
@@ -21,7 +21,7 @@ export default function KontaktPage() {
         <section className="pt-32 lg:pt-40 pb-12 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-brown">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <span className="text-mutedbrand">Kontakt</span>
             </div>

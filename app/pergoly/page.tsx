@@ -15,7 +15,7 @@ import { pergolaFaqs } from "@/lib/faqs";
 import { JsonLd, productSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pergoly - WoodSteel.sk",
+  title: "Pergoly - Woodsteel.sk",
   description:
     "Drevené a hliníkové pergoly na mieru — návrh, vlastná SK výroba aj montáž. Prístrešky na auto a príprava na neskoršie zasklenie.",
   alternates: { canonical: "https://woodsteel.sk/pergoly/" },
@@ -66,7 +66,7 @@ export default function PergolyPage() {
     <>
       <JsonLd
         data={productSchema({
-          name: "Pergoly WoodSteel",
+          name: "Pergoly Woodsteel",
           description:
             "Hliníkové a drevené pergoly a hliníkové prístrešky na auto. Vlastná SK výroba s 5+ rokmi záruka.",
           image:
@@ -90,7 +90,7 @@ export default function PergolyPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-brown/95 via-brown/60 to-brown/20" />
           <div className="relative z-10 max-w-7xl mx-auto w-full px-5 lg:px-8 pb-20 pt-32 lg:pb-24 lg:pt-40">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-white transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-white transition-colors">Woodsteel</Link>
               <span>/</span>
               <span className="text-white">Pergoly</span>
             </div>
@@ -172,7 +172,7 @@ export default function PergolyPage() {
                 Premyslené do najmenšieho detailu
               </h2>
               <p className="mt-6 text-mutedbrand leading-relaxed">
-                Každá pergola od WoodSteel ide cez ten istý 5-krokový proces — od
+                Každá pergola od Woodsteel ide cez ten istý 5-krokový proces — od
                 osobného zamerania až po finálnu montáž naším tímom.
               </p>
             </div>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { GlazingSystemPage } from "@/components/GlazingSystemPage";
 
 export const metadata: Metadata = {
-  title: "Bezrámové zasklenie terás - WoodSteel.sk",
+  title: "Bezrámové zasklenie terás - Woodsteel.sk",
   description:
     "Bezrámový posuvný systém na zasklenie terasy. Bezpečnostné jednosklo, zasklenie až do výšky 3 metrov, minimalistický vzhľad bez viditeľných rámov.",
   alternates: { canonical: "https://woodsteel.sk/zasklenie-teras/bezramove-zasklenie/" },

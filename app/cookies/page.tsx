@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 
 export const metadata: Metadata = {
-  title: "Cookies - WoodSteel.sk",
+  title: "Cookies - Woodsteel.sk",
   description:
     "Aké súbory cookies na woodsteel.sk používame, na čo slúžia a ako svoj súhlas kedykoľvek zmeníte alebo odvoláte.",
   alternates: { canonical: "https://woodsteel.sk/cookies/" },
@@ -43,7 +43,7 @@ export default function CookiesPage() {
         <section className="pt-32 lg:pt-40 pb-12 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-brown">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <span className="text-mutedbrand">Cookies</span>
             </div>

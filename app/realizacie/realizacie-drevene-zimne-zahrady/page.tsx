@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RealizationsSubpage } from "@/components/RealizationsSubpage";
 
 export const metadata: Metadata = {
-  title: "Realizácie - Drevené zimné záhrady - WoodSteel.sk",
+  title: "Realizácie - Drevené zimné záhrady - Woodsteel.sk",
   description: "Naše dokončené realizácie drevených zimných záhrad — BSH drevené konštrukcie.",
   alternates: { canonical: "https://woodsteel.sk/realizacie/realizacie-drevene-zimne-zahrady/" },
 };

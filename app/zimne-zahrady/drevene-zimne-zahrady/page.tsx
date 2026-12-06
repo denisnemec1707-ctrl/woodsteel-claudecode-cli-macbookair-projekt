@@ -3,7 +3,7 @@ import { ProductSubpage } from "@/components/ProductSubpage";
 import { zimnaZahradaFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Drevené zimné záhrady - WoodSteel.sk",
+  title: "Drevené zimné záhrady - Woodsteel.sk",
   description:
     "Drevené zimné záhrady z BSH dreva. Teplo a charakter klasiky, garancia 5+ rokov, vlastná SK výroba.",
   alternates: { canonical: "https://woodsteel.sk/zimne-zahrady/drevene-zimne-zahrady/" },

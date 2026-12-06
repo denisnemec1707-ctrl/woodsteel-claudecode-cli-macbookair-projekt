@@ -27,7 +27,7 @@ const INSTAGRAM_URL = "https://www.instagram.com/woodsteelsk/";
 
 // Visual mock of the latest 8 posts. In production this should be replaced with
 // a live feed via Instagram Basic Display API or a service like Behold.so / Curator.io.
-// Currently uses real WoodSteel project photos as visual placeholders.
+// Currently uses real Woodsteel project photos as visual placeholders.
 const posts = [
   "/images/hlinikova-pergola-BA-Vrakuna.jpeg",
   "/images/zimna-zahrada-hamuliakovo.jpeg",

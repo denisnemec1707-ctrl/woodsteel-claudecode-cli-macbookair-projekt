@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RealizationsSubpage } from "@/components/RealizationsSubpage";
 
 export const metadata: Metadata = {
-  title: "Realizácie - Hliníkové pergoly - WoodSteel.sk",
+  title: "Realizácie - Hliníkové pergoly - Woodsteel.sk",
   description: "Naše dokončené realizácie hliníkových pergol na mieru z celého Slovenska.",
   alternates: { canonical: "https://woodsteel.sk/realizacie/realizacie-hlinikove-pergoly/" },
 };

@@ -69,10 +69,10 @@ export function Header({ overlay = false }: HeaderProps) {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-5 lg:px-8 h-14 sm:h-16 lg:h-20 flex items-center justify-between gap-4 sm:gap-6">
         {/* Logo */}
-        <Link href="/" className="flex items-center group shrink-0" aria-label="WoodSteel — domov">
+        <Link href="/" className="flex items-center group shrink-0" aria-label="Woodsteel — domov">
           <Image
             src="/logo/woodsteel-logo.png"
-            alt="WoodSteel"
+            alt="Woodsteel"
             width={336}
             height={200}
             priority

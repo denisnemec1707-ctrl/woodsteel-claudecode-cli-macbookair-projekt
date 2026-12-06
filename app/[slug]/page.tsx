@@ -29,7 +29,7 @@ export async function generateMetadata({
   if (!post) return {};
   const seo = prodMeta(`/${slug}/`);
   return {
-    title: seo?.title || `${post.title} - WoodSteel.sk`,
+    title: seo?.title || `${post.title} - Woodsteel.sk`,
     description: seo?.meta_description || post.excerpt,
     alternates: { canonical: `https://woodsteel.sk/${slug}/` },
     openGraph: {

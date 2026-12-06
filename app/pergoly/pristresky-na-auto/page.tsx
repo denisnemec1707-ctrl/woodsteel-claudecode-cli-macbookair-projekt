@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ProductSubpage } from "@/components/ProductSubpage";
 
 export const metadata: Metadata = {
-  title: "Prístrešky na auto - WoodSteel.sk",
+  title: "Prístrešky na auto - Woodsteel.sk",
   description:
     "Hliníkové prístrešky na auto na mieru — kotvené do domu alebo samostatne stojace. Odvodnenie skryté v konštrukcii, vlastná SK výroba.",
   alternates: { canonical: "https://woodsteel.sk/pergoly/pristresky-na-auto/" },

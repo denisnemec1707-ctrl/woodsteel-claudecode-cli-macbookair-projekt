@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { CatalogDownload } from "@/components/CatalogDownload";
 
 export const metadata: Metadata = {
-  title: "Na stiahnutie - WoodSteel.sk",
+  title: "Na stiahnutie - Woodsteel.sk",
   description: "PDF katalógy, reklamačné formuláre a referenčné dokumenty na stiahnutie.",
   alternates: { canonical: "https://woodsteel.sk/na-stiahnutie/" },
 };
@@ -21,7 +21,7 @@ type Doc = {
 
 const docs: Doc[] = [
   {
-    title: "WoodSteel katalóg 2025",
+    title: "Woodsteel katalóg 2025",
     file: "/download/woodsteel-katalog-2025.pdf",
     size: "7.0 MB",
     note: "Kompletný produktový katalóg — pergoly, zimné záhrady, zasklenia, doplnky",
@@ -56,7 +56,7 @@ export default function NaStiahnutiePage() {
         <section className="pt-32 lg:pt-40 pb-12 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8 text-center">
             <div className="text-eyebrow text-gold mb-4 inline-flex items-center gap-2">
-              <Link href="/" className="hover:text-brown">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <span className="text-mutedbrand">Na stiahnutie</span>
             </div>

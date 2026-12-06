@@ -33,7 +33,7 @@ export function GlazingSystemPage({ tag, name, claim, description, features, ima
         <section className="pt-32 lg:pt-40 pb-12 lg:pb-16 bg-cream/40">
           <div className="max-w-7xl mx-auto px-5 lg:px-8">
             <div className="text-eyebrow text-gold mb-4 inline-flex flex-wrap items-center gap-2">
-              <Link href="/" className="hover:text-brown transition-colors">WoodSteel</Link>
+              <Link href="/" className="hover:text-brown transition-colors">Woodsteel</Link>
               <span className="opacity-50">/</span>
               <Link href="/zasklenie-teras" className="hover:text-brown transition-colors">
                 Zasklenie terás
