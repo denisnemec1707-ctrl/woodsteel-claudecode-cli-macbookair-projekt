@@ -8,6 +8,8 @@ import { clanokVizualizaciaHtml } from "./clanok-vizualizacia";
 import { clanokCenaHtml } from "./clanok-cena";
 import { clanokPristresokHtml } from "./clanok-pristresok";
 import { clanokJesenHtml } from "./clanok-jesen";
+import { clanokZasklenieVyhodyHtml } from "./clanok-zasklenie-vyhody";
+import { clanokZimnaVsPergolaHtml } from "./clanok-zimna-vs-pergola";
 
 /** Autori článkov — meno, rola a orezaná guľatá fotka. */
 export const autori = {
@@ -29,6 +31,14 @@ export type BlogPost = {
   summary?: string;
   /** Kto článok napísal. Keď chýba, uvedie sa Denis Nemec. */
   author?: AutorId;
+  /** Dátum poslednej úpravy textu — ide len do <lastmod> v sitemape.
+      Dátum vydania (`date`) ani to, čo vidí čitateľ, nemení. */
+  updated?: string;
+  /** Titulok pre Google. Keď chýba, zloží sa z `title` + " - Woodsteel.sk".
+      Má prednosť aj pred titulkom z prod crawlu (lib/seo.ts). */
+  seoTitle?: string;
+  /** Meta popis. Keď chýba, použije sa popis z crawlu, inak `excerpt`. */
+  seoDescription?: string;
   category: "Pergoly" | "Zimné záhrady" | "Zasklenia" | "Všeobecné";
   contentHtml?: string;
   contentLength?: number;
@@ -222,11 +232,16 @@ export const blogPosts: BlogPost[] = [
   }),
   enrich({
     slug: "zimna-zahrada-alebo-pergola-co-je-vhodnejsie",
-    title: "Zimná záhrada alebo pergola — čo je vhodnejšie?",
+    updated: "2026-12-08",
+    title: "Zimná záhrada alebo pergola? Porovnanie, ktoré vám pomôže rozhodnúť sa",
+    seoTitle: "Zimná záhrada alebo pergola? Porovnanie a ako sa rozhodnúť",
+    seoDescription:
+      "Zimná záhrada či pergola? Porovnanie podľa využitia, ceny, údržby a povolení. Plus tretia cesta: pergola, ktorú neskôr zasklíte.",
     date: "2025-09-28",
     image: "/images/zimna-zahrada-pergola-v2.jpg",
-    excerpt: "Investícia do outdoor priestoru — porovnanie dvoch najobľúbenejších riešení podľa rozpočtu, lokality, štýlu domu aj plánovaného využitia.",
+    excerpt: "Obe riešenia rozšíria terasu, ale každé inak. Porovnali sme ich v šiestich bodoch a pridali otázky, ktoré rozhodnutie uľahčia.",
     category: "Všeobecné",
+    contentHtml: clanokZimnaVsPergolaHtml,
   }),
   enrich({
     slug: "premena-terasy-na-zimnu-zahradu",
@@ -246,11 +261,16 @@ export const blogPosts: BlogPost[] = [
   }),
   enrich({
     slug: "zasklenie-terasy-a-jej-vyhody",
-    title: "Zasklenie terasy a jej výhody",
+    updated: "2026-12-08",
+    title: "Oplatí sa zasklenie terasy? Výhody, nevýhody a na čo si dať pozor",
+    seoTitle: "Oplatí sa zasklenie terasy? Výhody, nevýhody a výber systému",
+    seoDescription:
+      "Kedy sa zasklenie terasy oplatí, aké má nevýhody a ako vybrať medzi rámovým a bezrámovým systémom. Praktický prehľad od Woodsteel.",
     date: "2025-04-14",
     image: "/images/zasklenie-terasy-blog.jpg",
-    excerpt: "Posuvné systémy umožňujú mať otvorenú terasu v lete a uzavretý priestor v zime. Aké systémy existujú a ktorý si vybrať.",
+    excerpt: "Zasklená terasa sa dá používať od jari do neskorej jesene, no nie je to obývačka. Prečítajte si, čo od nej čakať a ktorý systém zvoliť.",
     category: "Zasklenia",
+    contentHtml: clanokZasklenieVyhodyHtml,
   }),
   enrich({
     slug: "poistenie-zimnej-zahrady",

@@ -14,11 +14,21 @@ const nextConfig: NextConfig = {
   // SEO migration: redirect old /clanky/[slug]/ URLs to new root /[slug]/
   // (prod woodsteel.sk articles live at root URL — we match that structure)
   async redirects() {
-    return blogPosts.map((p) => ({
+    const zClankov = blogPosts.map((p) => ({
       source: `/clanky/${p.slug}`,
       destination: `/${p.slug}`,
       permanent: true,
     }));
+
+    // Staré adresy z crawlu, ktoré vracali 404. Zdroje píšeme bez koncovej
+    // lomky — pri trailingSlash: true si Next obe verzie spáruje sám.
+    const stare404 = [
+      { source: "/premena-terasy-namu-zahradu", destination: "/premena-terasy-na-zimnu-zahradu/", permanent: true },
+      { source: "/clanky/zimne-zahrady", destination: "/clanky/", permanent: true },
+      { source: "/clanky/pergoly", destination: "/clanky/", permanent: true },
+    ];
+
+    return [...zClankov, ...stare404];
   },
 };
 

@@ -28,13 +28,17 @@ export async function generateMetadata({
   const post = getBlogPost(slug);
   if (!post) return {};
   const seo = prodMeta(`/${slug}/`);
+  // Vlastný titulok a popis majú prednosť aj pred prod crawlom — články,
+  // ktoré sme prepísali, musia ísť do Googlu s novým znením.
+  const title = post.seoTitle || seo?.title || `${post.title} - Woodsteel.sk`;
+  const description = post.seoDescription || seo?.meta_description || post.excerpt;
   return {
-    title: seo?.title || `${post.title} - Woodsteel.sk`,
-    description: seo?.meta_description || post.excerpt,
+    title,
+    description,
     alternates: { canonical: `https://woodsteel.sk/${slug}/` },
     openGraph: {
-      title: seo?.title || post.title,
-      description: seo?.meta_description || post.excerpt,
+      title: post.seoTitle || seo?.title || post.title,
+      description,
       type: "article",
       images: seo?.og_image ? [seo.og_image] : [post.image],
     },
