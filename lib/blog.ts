@@ -89,7 +89,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ako-citat-cenovu-ponuku-na-zimnu-zahradu",
     title: "Ako čítať cenovú ponuku: položka po položke",
     date: "2026-12-10",
-    image: "/images/co-ovplyvnuje-cenu.jpg",
+    image: "/images/clanok-ponuka.jpg",
     author: "peter-kurilla",
     excerpt:
       "Dve ponuky na to isté sa líšia o tretinu. Rozdiel je takmer vždy v troch položkách — a tie v ponuke býva najťažšie nájsť.",
@@ -102,7 +102,7 @@ export const blogPosts: BlogPost[] = [
     slug: "cistenie-a-udrzba-zasklenia",
     title: "Čistenie a údržba zasklenia: hodina práce dvakrát do roka",
     date: "2026-12-09",
-    image: "/images/zasklenie-ramovy-system.jpg",
+    image: "/images/clanok-cistenie.jpg",
     author: "branislav-kmec",
     excerpt:
       "Hliník a sklo sú bezúdržbové. Vodiace lišty nie — a práve tie rozhodujú o tom, či sa posuvné krídlo po piatich rokoch otvorí jednou rukou.",
@@ -115,7 +115,7 @@ export const blogPosts: BlogPost[] = [
     slug: "pergola-a-zasklenie-na-balkone-a-terase-bytu",
     title: "Pergola a zasklenie na terase bytu a v radovej zástavbe",
     date: "2026-12-08",
-    image: "/images/zasklenie-bezramove-hnede.jpg",
+    image: "/images/clanok-balkon.jpg",
     author: "viktor-farda",
     excerpt:
       "Na terase bytu sa nedá betónovať pätka a v radovej zástavbe je sused tri metre ďaleko. Väčšinou sa to aj tak dá — len treba vyriešiť kotvenie a súhlasy.",
@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ako-velka-ma-byt-pergola",
     title: "Aká veľká má byť pergola? Merajte nábytok, nie terasu",
     date: "2026-12-07",
-    image: "/images/hlinikova-pergola-svetla.jpeg",
+    image: "/images/clanok-rozmer.jpg",
     author: "denis-nemec",
     excerpt:
       "Najčastejšia vec, ktorú by zákazníci po realizácii zmenili, nie je farba ani strecha. Je to rozmer — a vždy v jednom smere.",
@@ -141,7 +141,7 @@ export const blogPosts: BlogPost[] = [
     slug: "zaruka-servis-a-nahradne-diely",
     title: "Záruka, servis a náhradné diely: čo si overiť pred podpisom",
     date: "2026-12-06",
-    image: "/images/realizace-montaz.jpg",
+    image: "/images/clanok-zaruka.jpg",
     author: "peter-kurilla",
     excerpt:
       "Konštrukcia má na dome zostať dvadsať rokov. Otázka, kto ju opraví za sedem, je rovnako dôležitá ako cena — a rieši sa takmer nikdy.",
@@ -154,7 +154,7 @@ export const blogPosts: BlogPost[] = [
     slug: "montaz-pergoly-v-zime",
     title: "Dá sa pergola stavať v zime? Áno, a má to výhody",
     date: "2026-12-05",
-    image: "/images/zimni-zahrada-podzim-vecer.jpg",
+    image: "/images/clanok-zimna-montaz.jpg",
     author: "branislav-kmec",
     excerpt:
       "Od novembra do februára dostávame rovnakú otázku: nemá zmysel čakať do jari? Nie — len treba vedieť, čo sa v mraze robiť dá a čo nie.",
@@ -167,7 +167,7 @@ export const blogPosts: BlogPost[] = [
     slug: "sietky-proti-hmyzu-a-screen-rolety",
     title: "Sieťky proti hmyzu a screen rolety: najčastejšie dopĺňaná vec",
     date: "2026-12-04",
-    image: "/images/hlinikova-pergola-senec.jpeg",
+    image: "/images/clanok-siete.jpg",
     author: "viktor-farda",
     excerpt:
       "V júni si to nikto nepredstaví. Potom príde prvý júlový večer so svetlom pod strechou a je jasné, prečo sa to malo riešiť pri návrhu.",
@@ -180,7 +180,7 @@ export const blogPosts: BlogPost[] = [
     slug: "zimna-zahrada-na-severnej-strane",
     title: "Zimná záhrada na severnej strane: má to zmysel?",
     date: "2026-12-03",
-    image: "/images/zimna-zahrada-kittse.jpeg",
+    image: "/images/clanok-sever.jpg",
     author: "denis-nemec",
     excerpt:
       "„Máme terasu na sever, tak to asi nemá zmysel.“ Túto vetu slýchame pravidelne a takmer vždy je to nedorozumenie.",
@@ -193,7 +193,7 @@ export const blogPosts: BlogPost[] = [
     slug: "posuvne-dvere-harmonika-alebo-pevne-zasklenie",
     title: "Posuv, harmonika alebo pevné zasklenie? Ako sa rozhodnúť",
     date: "2026-12-02",
-    image: "/images/zasklenie-bezramovy-system.jpg",
+    image: "/images/clanok-posuvy.jpg",
     author: "peter-kurilla",
     excerpt:
       "Zasklenie sa nevyberá podľa skla, ale podľa toho, ako sa otvára. Práve to rozhoduje, či budete priestor používať ako terasu alebo ako miestnosť.",
@@ -206,7 +206,7 @@ export const blogPosts: BlogPost[] = [
     slug: "podlaha-do-zimnej-zahrady-a-na-terasu",
     title: "Podlaha do zimnej záhrady a na terasu pod pergolou",
     date: "2026-12-01",
-    image: "/images/zimna-zahrada-dunajska-luzna.jpeg",
+    image: "/images/clanok-podlaha.jpg",
     author: "branislav-kmec",
     excerpt:
       "Konštrukcia vydrží desiatky rokov. Podlaha pod ňou býva prvá vec, ktorú zákazníci po pár rokoch riešia znova.",
@@ -219,7 +219,7 @@ export const blogPosts: BlogPost[] = [
     slug: "lamelova-strecha-alebo-pevna-strecha-pergoly",
     title: "Lamely, pevná strecha alebo sklo? Rozhodnutie, ktoré sa neodkladá",
     date: "2026-11-30",
-    image: "/images/hlinikova-pergola2.jpg",
+    image: "/images/clanok-lamely.jpg",
     author: "viktor-farda",
     excerpt:
       "Pri výbere pergoly sa väčšina rozhodnutí dá odložiť. Jedno sa odložiť nedá: aká bude strecha. Od toho sa odvíja cena aj to, ako priestor budete používať.",
@@ -232,7 +232,7 @@ export const blogPosts: BlogPost[] = [
     slug: "osvetlenie-a-elektrika-v-pergole",
     title: "Osvetlenie a elektrika v pergole: čo pripraviť vopred",
     date: "2026-11-29",
-    image: "/images/ako-vyuzit-pergolu-v2.jpg",
+    image: "/images/clanok-elektrika.jpg",
     author: "denis-nemec",
     excerpt:
       "Najčastejšie dopĺňaná vec po realizácii nie je vykurovanie ani svetlá. Je to vedenie k nim — a to sa potom už nedá pridať rozumne.",
@@ -245,7 +245,7 @@ export const blogPosts: BlogPost[] = [
     slug: "vetranie-zimnej-zahrady-a-kondenzacia-na-skle",
     title: "Vetranie zimnej záhrady a zarosené sklá",
     date: "2026-11-28",
-    image: "/images/zimna-zahrada-hamuliakovo.jpeg",
+    image: "/images/clanok-vetranie.jpg",
     author: "branislav-kmec",
     excerpt:
       "Keď niekto píše, že má v zimnej záhrade zarosené sklá, takmer nikdy to nie je chyba skla. Je to chyba vetrania.",
@@ -258,7 +258,7 @@ export const blogPosts: BlogPost[] = [
     slug: "vykurovanie-zimnej-zahrady",
     title: "Vykurovanie zimnej záhrady: čo sa reálne používa",
     date: "2026-11-27",
-    image: "/images/zimna-zahrada-moderna.jpeg",
+    image: "/images/clanok-vykurovanie.jpg",
     author: "peter-kurilla",
     excerpt:
       "Nie každá zimná záhrada potrebuje radiátor. Zato to, čo si väčšina ľudí kupuje ako riešenie na zimu, býva najdrahšia prevádzka, akú si vedia vybrať.",
@@ -271,7 +271,7 @@ export const blogPosts: BlogPost[] = [
     slug: "odvodnenie-pergoly-a-zimnej-zahrady",
     title: "Odvodnenie pergoly a zimnej záhrady: kam ide všetka tá voda",
     date: "2026-11-26",
-    image: "/images/hlinikova-pergola4.jpg",
+    image: "/images/clanok-odvodnenie.jpg",
     author: "viktor-farda",
     excerpt:
       "Pergola zväčší plochu, z ktorej vám do záhrady steká voda. Pri bežnej prehánke ide o stovky litrov v priebehu pár minút.",
@@ -284,7 +284,7 @@ export const blogPosts: BlogPost[] = [
     slug: "snehove-zatazenie-pergoly",
     title: "Sneh na streche pergoly: číslo, ktoré rozhoduje o cene",
     date: "2026-11-25",
-    image: "/images/hlinikova-pergola-trencin.jpeg",
+    image: "/images/clanok-sneh.jpg",
     author: "branislav-kmec",
     excerpt:
       "Keď je jedna ponuka o tretinu nižšia, rozdiel je takmer vždy v jednej z troch vecí. Jednou z nich je dimenzovanie na sneh.",
@@ -297,7 +297,7 @@ export const blogPosts: BlogPost[] = [
     slug: "zaklady-a-patky-pod-pergolu",
     title: "Základy a pätky: to, čo nikto nevidí a čo rozhoduje o všetkom",
     date: "2026-11-24",
-    image: "/images/zaklady-konstrukcie.jpg",
+    image: "/images/clanok-zaklady.jpg",
     author: "denis-nemec",
     excerpt:
       "Väčšina problémov, ktoré sme pri pergolách videli opravovať, nemala príčinu v konštrukcii. Mala ju v podklade.",
@@ -310,7 +310,7 @@ export const blogPosts: BlogPost[] = [
     slug: "zimna-zahrada-a-stavebne-povolenie",
     title: "Zimná záhrada a stavebné povolenie: čo naozaj treba vyriešiť",
     date: "2026-11-23",
-    image: "/images/zimna-zahrada-horne-janiky.jpeg",
+    image: "/images/clanok-povolenie.jpg",
     author: "peter-kurilla",
     excerpt:
       "Pri väčšine pergol sa stavebný úrad riešiť nemusí. Pri zimnej záhrade takmer vždy musí — a rozhoduje úrad vo vašej obci, nie dodávateľ.",
